@@ -1,0 +1,150 @@
+/* 1. Algemene Pagina Instellingen */ css
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('images/achtergrond.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* Zorgt dat achtergrond blijft staan bij scrollen */
+  min-height: 100vh;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 15px; /* Verander 30px naar 15px of 10px om het menu smaller te maken */
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    max-width: 400px; /* Het menu wordt nooit breder dan dit */
+    margin: 0 auto;   /* Zorgt dat het smalle menu in het midden blijft staan */
+}
+
+/* 2. De Header Container (Centreren van Logo + Menu) */
+header {
+  display: flex;
+  flex-direction: column;   /* Logo boven, menu onder */
+  align-items: center;      /* Horizontaal centreren */
+  justify-content: center;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.1); /* Lichte transparante balk */
+}
+
+/* 3. Logo Styling (Vaste grootte) */
+.logo {
+  height: 80px;            /* Hier bepaal je de grootte */
+  width: 80px;
+  border-radius: 50%;      /* Maakt het logo rond */
+  object-fit: cover;
+  margin-bottom: 20px;     /* Ruimte tussen logo en menu */
+  border: 2px solid #333333;
+}
+
+
+/* De kleur als je er met de muis op staat */
+.menu-item:hover {
+    color: #555555 !important;
+}
+
+/* Zorgt dat de menu-items naast elkaar staan in plaats van onder elkaar */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* 2. De inhoud (logo + menu) die naast elkaar moet staan */
+.nav-content {
+  display: flex;         /* Zet logo en menu naast elkaar */
+  align-items: center;    /* Zet ze op dezelfde hoogte */
+  gap: 40px;             /* Ruimte tussen logo en menu */
+
+}
+
+/* Logo met ronde hoeken */
+.logo {
+  height: 70px;        /* hoogte logo */
+  width: 70px;         /* breedte gelijk aan hoogte voor cirkelvorm */
+  border-radius: 70%;  /* volledig rond */
+
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  background-image: url('images/achtergrond.jpg');
+  background-size: cover;       /* vult de hele pagina */
+  background-position: center;  /* afbeelding gecentreerd */
+  background-repeat: no-repeat; /* geen herhaling */
+  color: white;                 /* tekst zichtbaar maken */
+  min-height: 100vh;            /* minimaal 100% van de schermhoogte */
+
+
+
+
+  body {
+      background-color: #111; /* Donkere achtergrond voor een beter glow effect */
+      margin: 0;
+      font-family: sans-serif;
+  }
+
+  /* De container die de hele breedte vult */
+  .navbar {
+      display: flex;
+      justify-content: center; /* Brengt het geheel naar het midden van de pagina */
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.6); /* Transparante zwarte balk */
+  }
+
+
+  }
+
+  .logo {
+      max-width: 200px;
+      height: auto;
+      margin-bottom: 20px;
+  }
+
+  .menu {
+      list-style: none;
+      display: flex;
+      gap: 30px; /* Ruimte tussen de knoppen */
+      padding: 0;
+  }
+
+  .menu-item {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.3s; /* Zorgt dat de glow vloeiend aan- en uitgaat */
+  }
+
+  /* Het opgloeien (Glow effect) */
+  .menu-item:hover {
+      color: #00fbff; /* De tekstkleur verandert */
+      text-shadow: 0 0 10px #00fbff,
+                   0 0 20px #00fbff,
+                   0 0 40px #00fbff; /* De gloed */
+
+  }
+
+  .mijn-icoon {
+      width: 32px;      /* De breedte van je icoon */
+      height: 32px;     /* De hoogte van je icoon */
+      object-fit: contain; /* Zorgt dat het plaatje niet vervormt */
+      margin: 10px;     /* Ruimte tussen de icoontjes */
+      transition: 0.2s; /* Voor een mooi effect bij hover */
+  }
+
+  .mijn-icoon:hover {
+      opacity: 0.7;     /* Wordt een beetje doorzichtig als je eroverheen gaat */
+      transform: scale(1.1); /* Wordt een klein beetje groter */
+  }
